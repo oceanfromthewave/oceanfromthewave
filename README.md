@@ -56,3 +56,10 @@ AI 코딩 도구 도입 검증을 맡아, **시나리오·E2E 시험**으로 결
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**[ClipFlow](https://github.com/oceanfromthewave/clipFlow)** — 웹에서 복사한 텍스트를 자동으로 기록·분류하고 사이드 패널에서 검색해 다시 쓰는 Chrome 확장 (Manifest V3). 기록은 브라우저 안에만 저장하고 민감정보는 걸러냄. Vitest·Playwright E2E로 검증, Chrome 웹 스토어 심사 중.
+
+![Chrome Extension](https://img.shields.io/badge/Chrome_Extension_MV3-4285F4?style=flat&logo=googlechrome&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![IndexedDB](https://img.shields.io/badge/IndexedDB_%28Dexie%29-5A5A5A?style=flat)
