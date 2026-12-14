@@ -31,7 +31,7 @@ AI 코딩 도구 도입 검증을 맡아, **시나리오·E2E 시험**으로 결
 
 **그 외**
 
-[![Other Skills](https://skillicons.dev/icons?i=mysql,ts,react,vue,electron)](https://skillicons.dev)
+[![Other Skills](https://skillicons.dev/icons?i=mysql,ts,react,electron)](https://skillicons.dev)
 
 ### 💼 Experience
 
